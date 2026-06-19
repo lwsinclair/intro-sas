@@ -1,0 +1,8 @@
+{
+  "bundle": "t008_freq_weight_chisq",
+  "source_file": "Code/Other Topics/Hypothesis Testing/m10.3_lecture_practice_Chi-Square.sas",
+  "source_blob_sha": "2c92c01a722cdee00cfec87798fb4bfc7527473b",
+  "source_commit": "3931e79e37ca8fcd17ad640193f73a4c9b70eee3",
+  "tier": "real_data",
+  "notes": "Chi-square test for association between two categorical variables using a WEIGHT statement to supply cell counts (soda preference x pet preference). Self-contained DATALINES. The source is a practice file; per its own printed instructions ('add weight weight; and use the CHISQ option') the prescribed PROC FREQ step was added to exercise the exercise's data."
+}

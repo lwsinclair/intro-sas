@@ -1,0 +1,104 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA simple1
+
+
+NOTE: Wrote simple1 (1 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=simple1
+
+NOTE: PROC PRINT completed: 1 observations printed, 2 variables
+NOTE: DATA simple2
+
+
+NOTE: Wrote simple2 (4 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=simple2
+
+NOTE: PROC PRINT completed: 4 observations printed, 2 variables
+NOTE: DATA simple3
+
+
+NOTE: Wrote simple3 (4 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=simple3
+
+NOTE: PROC PRINT completed: 4 observations printed, 1 variables
+NOTE: DATA simple4
+
+
+NOTE: Wrote simple4 (6 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=simple4
+
+NOTE: PROC PRINT completed: 6 observations printed, 1 variables
+NOTE: DATA simple5
+
+
+NOTE: Wrote simple5 (41 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=simple5
+
+NOTE: PROC PRINT completed: 41 observations printed, 1 variables
+NOTE: DATA simple6
+
+
+NOTE: Wrote simple6 (10 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=simple6
+
+NOTE: PROC PRINT completed: 10 observations printed, 1 variables
+NOTE: DATA simple7
+
+
+NOTE: Wrote simple7 (4 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=simple7
+
+NOTE: PROC PRINT completed: 4 observations printed, 1 variables
+NOTE: DATA nested
+
+
+NOTE: Wrote nested (10 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=nested
+
+NOTE: PROC PRINT completed: 10 observations printed, 2 variables
+NOTE: DATA simple8
+
+
+NOTE: Wrote simple8 (11 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=simple8
+
+NOTE: PROC PRINT completed: 11 observations printed, 1 variables
+NOTE: DATA simple9
+
+
+NOTE: Wrote simple9 (10 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=simple9
+
+NOTE: PROC PRINT completed: 10 observations printed, 1 variables

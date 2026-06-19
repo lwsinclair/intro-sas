@@ -1,0 +1,45 @@
+                    The CORR Procedure
+                            2 Variables:    x   y
+                    Simple Statistics
+Variable         N      Mean   Std Dev       Sum   Minimum   Maximum
+--------  --------  --------  --------  --------  --------  --------
+x               10  54.40000  35.75596  544.00000   1.00000  94.00000
+y               10  24.40000  14.96811  244.00000   3.00000  46.00000
+   Pearson Correlation Coefficients, N = 10
+          Prob > |r| under H0: Rho=0
+                   x         y
+--------  --------  --------
+x          1.00000  -0.00282
+              .       0.9938
+y         -0.00282   1.00000
+            0.9938      .
+                    The CORR Procedure
+                            2 Variables:    x   y
+                    Simple Statistics
+Variable         N      Mean   Std Dev       Sum   Minimum   Maximum
+--------  --------  --------  --------  --------  --------  --------
+x               10    5.50000   3.02765    55.00000    1.00000   10.00000
+y               10  104.50000   3.02765  1045.00000  100.00000  109.00000
+   Pearson Correlation Coefficients, N = 10
+          Prob > |r| under H0: Rho=0
+                   x         y
+--------  --------  --------
+x          1.00000   1.00000
+              .       <.0001
+y          1.00000   1.00000
+            <.0001      .
+                    The CORR Procedure
+                            2 Variables:    x   y
+                    Simple Statistics
+Variable         N      Mean   Std Dev       Sum   Minimum   Maximum
+--------  --------  --------  --------  --------  --------  --------
+x               10   5.50000   3.02765   55.00000   1.00000   10.00000
+y               10  95.50000   3.02765  955.00000  91.00000  100.00000
+   Pearson Correlation Coefficients, N = 10
+          Prob > |r| under H0: Rho=0
+                   x         y
+--------  --------  --------
+x          1.00000  -1.00000
+              .       <.0001
+y         -1.00000   1.00000
+            <.0001      .

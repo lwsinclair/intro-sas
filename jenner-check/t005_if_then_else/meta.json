@@ -1,0 +1,8 @@
+{
+  "bundle": "t005_if_then_else",
+  "source_file": "Code/06. Conditional Processing and Do Groups/If Then Vs If Then Else.sas",
+  "source_blob_sha": "17868c8da4b854d788f13a112f45501a96692ee7",
+  "source_commit": "3931e79e37ca8fcd17ad640193f73a4c9b70eee3",
+  "tier": "real_data",
+  "notes": "Recoding a dummy variable two ways to contrast IF-THEN against IF-THEN-ELSE behavior on missing values. Self-contained DATALINES. Trimmed a free-text note paragraph and a trailing R snippet (neither is SAS) so the file parses; both recode DATA steps kept verbatim."
+}

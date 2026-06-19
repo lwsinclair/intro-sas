@@ -1,0 +1,34 @@
+
+  Obs    first  gender  matric
+-----  -------  ------  ------
+    1  Angela   F         2010
+    2  Dawn     F         2011
+    3  Aaron    M         2011
+    4  Sruthi   F         2012
+    5  Lindsey  F         2012
+    6  Natalie  F         2012
+
+  Obs    first  gender  matric
+-----  -------  ------  ------
+    1  Angela   F         2010
+    2  Dawn     F         2011
+    3  Aaron    M         2011
+    4  Sruthi   F         2012
+    5  Lindsey  F         2012
+    6  Natalie  F         2012
+    7  Sara               2013
+    8  Dennis             2013
+
+  Obs    first  gender  matric
+-----  -------  ------  ------
+    1  Angela   F         2010
+    2  Dawn     F         2011
+    3  Aaron    M         2011
+    4  Sruthi   F         2012
+    5  Lindsey  F         2012
+    6  Natalie  F         2012
+    7  Sara               2013
+    8  Dennis             2013
+    9  Nathan             2014
+   10  Gloria             2014
+

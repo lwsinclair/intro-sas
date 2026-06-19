@@ -1,0 +1,8 @@
+{
+  "bundle": "t006_corr_sgplot",
+  "source_file": "Code/03. Descriptive Analysis II/01 Continuous and Continuous.sas",
+  "source_blob_sha": "8209b3425e17cbbfa7e38be2ab6ae4b4e048f900",
+  "source_commit": "3931e79e37ca8fcd17ad640193f73a4c9b70eee3",
+  "tier": "real_data",
+  "notes": "Relationship between two continuous variables: PROC SGPLOT scatter plots (including the DATALABEL option) and PROC CORR Pearson coefficients across uncorrelated (~0), perfectly positive (+1) and perfectly negative (-1) data. Self-contained DATALINES. Converted the leading star-comment header to a block comment and trimmed a trailing external LIBNAME survey-data section; all SGPLOT/CORR steps on the instream data kept verbatim."
+}

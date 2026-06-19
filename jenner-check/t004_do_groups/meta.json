@@ -1,0 +1,8 @@
+{
+  "bundle": "t004_do_groups",
+  "source_file": "Code/06. Conditional Processing and Do Groups/03 Do Groups.sas",
+  "source_blob_sha": "3bcf0db2c3c50a68c3ea9cb67b0be0f501ee5931",
+  "source_commit": "3931e79e37ca8fcd17ad640193f73a4c9b70eee3",
+  "tier": "real_data",
+  "notes": "Conditional processing with DO groups: contrasts repeated IF-THEN assignments against IF-THEN DO blocks, plus MISSING() with conditional DELETE and the SUM() function. Self-contained DATALINES. Trimmed a trailing INFILE block that read an external local file path (and contained source typos) so the bundle runs end to end; all DO-group logic kept verbatim."
+}

@@ -1,0 +1,116 @@
+                                Viewing the descriptive portion of the Example data set                                 
+
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: example
+Observations:  20
+Variables:     5
+
+Variables (in alphabetical order):
+
+  #  Variable    Type    Len  Format  Label
+---  ----------  ----  -----  ------  -----
+  1  disability   Num      8  YESNO   
+  2  ht_in        Num      8          
+  3  id          Char    200          
+  4  sex         Char    200          
+  5  wgt_lbs      Num      8          
+
+-------------------------------------------------------------------------------
+
+                                                   Study Participants                                                   
+                                                   By Participant Sex                                                   
+
+   sex   id  disability  ht_in  wgt_lbs
+sex=Female
+
+   sex   id  disability  ht_in  wgt_lbs  
+Female  002          No     60      112
+Female  003         Yes     64      130
+Female  004          No     65      154
+Female  007          No     68      140
+Female  012          No     69      151
+Female  013         Yes     66      147
+Female  014          No     68      196
+Female  016          No     69      190
+Female  017          No     66      194
+Female  019          No     65      176
+Female  020          No     65      102
+
+sex=Male
+
+   sex   id  disability  ht_in  wgt_lbs  
+Male    001          No     71      190
+Male    005          No     73      173
+Male    006          No     69      182
+Male    008          No     73      185
+Male    009         Yes     71      199
+Male    010         Yes     66      155
+Male    011          No     71      213
+Male    015           .     75      212
+Male    018           .     71      194
+
+                                                Frequency of Disability                                                 
+                                                   By Participant Sex                                                   
+
+                                                   The FREQ Procedure
+
+Table of sex by disability
+
+sex    |        No |       Yes |      Total
+-------+-----------+-----------+-----------
+Female |         9 |         2 |         11
+       |     50.00 |     11.11 |      61.11
+       |     81.82 |     18.18 |     100.00
+       |     64.29 |     50.00 |      61.11
+-------+-----------+-----------+-----------
+Male   |         5 |         2 |          7
+       |     27.78 |     11.11 |      38.89
+       |     71.43 |     28.57 |     100.00
+       |     35.71 |     50.00 |      38.89
+-------+-----------+-----------+-----------
+Total  |        14 |         4 |         18
+
+Statistics for Table of sex by disability
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                1 0.2672       0.6052
+Likelihood Ratio Chi-Square               1 0.2626       0.6084
+Fisher's Exact Test                                      1.0000
+
+Phi Coefficient                      0.1218
+Contingency Coefficient              0.1209
+Cramer's V                           0.1218
+
+                                                Frequency of Disability                                                 
+                                                   By Participant Sex                                                   
+
+               The TTEST Procedure                
+           Variable:  Height in Inches            
+
+sex                N      Mean   Std Dev   Std Err
+----------  --------  --------  --------  --------
+Female            11   65.9091    2.6251    0.7915
+Male               9   71.1111    2.5712    0.8571
+Diff (1-2)             -5.2020                    
+
+sex         Lower CL Mean      Mean  Upper CL Mean  Lower CL Std Dev   Std Dev  Upper CL Std Dev
+----------  -------------  --------  -------------  ----------------  --------  ----------------
+Female            64.1456   65.9091        67.6726            1.8342    2.6251            4.6068
+Male              69.1347   71.1111        73.0875            1.7367    2.5712            4.9258
+Diff (1-2)        -7.6584   -5.2020        -2.7457            1.9655    2.6013            3.8468
+
+Method         Variances        DF   t Value  Pr > |t|
+-------------  ---------  --------  --------  --------
+Pooled         Equal            18     -4.45    0.0003
+Satterthwaite  Unequal        17.4     -4.46    0.0003
+
+   Equality of Variances    
+
+Method     F Value    Pr > F
+--------  --------  --------
+Folded F      1.04    0.9722
+

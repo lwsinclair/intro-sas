@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_set_concatenate",
+  "source_file": "Code/08. Working with Multiple SAS Data Sets/04 Concatenating.sas",
+  "source_blob_sha": "50e868e9f2cbe89f6b9a5a5a774c990cb58c1e22",
+  "source_commit": "3931e79e37ca8fcd17ad640193f73a4c9b70eee3",
+  "tier": "real_data",
+  "notes": "Concatenating data sets with a DATA step SET: identical variables, differing variable names (showing the separate columns), and a SET with RENAME= to align differing names into one column. Self-contained DATALINES. Verbatim from source."
+}

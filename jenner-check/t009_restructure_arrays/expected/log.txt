@@ -1,0 +1,92 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA DIAGNOSE
+
+NOTE: Processing inline DATALINES (4 lines)
+
+NOTE: Read 4 rows from DATALINES.
+NOTE: Wrote DIAGNOSE (4 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA NEW_DX1
+
+
+NOTE: Read 4 rows from DIAGNOSE.
+NOTE: Wrote NEW_DX1 (8 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA NEW_DX
+
+
+NOTE: Read 4 rows from DIAGNOSE.
+NOTE: Wrote NEW_DX (8 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_dx.spec.json
+NOTE: PROC FREQ statement used.
+NOTE: DATA ONEPER
+
+NOTE: Processing inline DATALINES (3 lines)
+
+NOTE: Read 3 rows from DATALINES.
+NOTE: Wrote ONEPER (3 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA MANYPER
+
+
+NOTE: Read 3 rows from ONEPER.
+NOTE: Wrote MANYPER (9 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA WT_ONE
+
+NOTE: Processing inline DATALINES (2 lines)
+
+NOTE: Read 2 rows from DATALINES.
+NOTE: Wrote WT_ONE (2 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA WT_MANY
+
+
+NOTE: Read 2 rows from WT_ONE.
+NOTE: Wrote WT_MANY (12 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA MANYPER2
+
+NOTE: Processing inline DATALINES (8 lines)
+
+NOTE: Read 8 rows from DATALINES.
+NOTE: Wrote MANYPER2 (8 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=MANYPER2
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 8 rows from MANYPER2.
+NOTE: Wrote MANYPER2 (8 rows, 3 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA ONEPER
+
+
+NOTE: Read 8 rows from MANYPER2.
+NOTE: Wrote ONEPER (3 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=ONEPER
+
+NOTE: PROC PRINT completed: 3 observations printed, 4 variables

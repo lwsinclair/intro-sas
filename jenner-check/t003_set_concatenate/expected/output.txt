@@ -1,0 +1,25 @@
+
+  Obs     first  gender  program
+-----  --------  ------  -------
+    1  Alison    F       MPH
+    2  Ming      F       MPH
+    3  Brian     M       MPH
+    4  Tiffany   F       DrPH
+    5  Florence  F       DrPH
+
+  Obs    first  gender  program  degree
+-----  -------  ------  -------  ------
+    1  Alison   F       MPH
+    2  Ming     F       MPH
+    3  Brian    M       MPH
+    4  Jessica  F                MHA
+    5  Ryan     M                MHA
+
+  Obs    first  gender  program
+-----  -------  ------  -------
+    1  Alison   F       MPH
+    2  Ming     F       MPH
+    3  Brian    M       MPH
+    4  Jessica  F       MHA
+    5  Ryan     M       MHA
+

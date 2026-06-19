@@ -1,0 +1,45 @@
+
+                      The SURVEYLOGISTIC Procedure
+
+  Number of Observations         12
+  Number of Events                6
+  Number of Non-Events            6
+  Link Function               logit
+  Variance Method            TAYLOR
+
+                Model Fit Statistics
+
+  -2 Log Likelihood          3.5547
+  AIC                       17.5547
+  SC                        20.9491
+
+                  Analysis of Maximum Likelihood Estimates
+
+Parameter                   Estimate       Std Error     t Value    Pr > |t|
+----------------------------------------------------------------------------
+Intercept                  -1.839974        1.345442     -1.3676      0.2297
+X1_always             -9469317347.801723        1.154512  -8202011511.3494      0.0000
+X1_sometimes               -2.917967        0.950717     -3.0692      0.0278
+X1_usually                  0.231317        1.071424      0.2159      0.8376
+X2_0.0                      3.298957        1.477152      2.2333      0.0758
+X2_1.0                      3.554054        0.872684      4.0726      0.0096
+X2_2.0                2143763936.680372        1.715633  1249547067.7861      0.0000
+----------------------------------------------------------------------------
+
+                         Odds Ratio Estimates
+
+Effect                    Odds Ratio
+------------------------------------
+X1_always                     0.0000
+X1_sometimes                  0.0540
+X1_usually                    1.2603
+X2_0.0                       27.0844
+X2_1.0                       34.9547
+X2_2.0                              
+------------------------------------
+
+                       Association of Predicted Probabilities
+
+  Percent Concordant     100.0
+  Percent Discordant       0.0
+  c Statistic           1.0000

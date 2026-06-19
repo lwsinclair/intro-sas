@@ -1,0 +1,8 @@
+{
+  "bundle": "t010_means_central_tendency",
+  "source_file": "Code/02. Descriptive Analysis I/05 Measures of Central Tendency.sas",
+  "source_blob_sha": "dcb7f699ce92f21bed91200d9bb6b970a2434840",
+  "source_commit": "3931e79e37ca8fcd17ad640193f73a4c9b70eee3",
+  "tier": "real_data",
+  "notes": "PROC MEANS for measures of central tendency: the default statistics for all numeric variables, then an explicit statistic list (N MEAN MEDIAN MODE STD MIN MAX) with MAXDEC=2 for one variable. Data includes a deliberate outlier illustrating its effect on the mean. Self-contained DATALINES. Converted the leading star-comment header to a block comment; both MEANS steps verbatim."
+}

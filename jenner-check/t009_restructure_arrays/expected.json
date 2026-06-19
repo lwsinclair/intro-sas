@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-06-19T05:24:19.941872Z",
+  "_captured_run_id": "r_019ede5615f67a80be3a8af038498274",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote new_dx (8 rows, 2 columns).",
+    "NOTE: Wrote wt_many (12 rows, 4 columns).",
+    "NOTE: Wrote oneper (3 rows, 4 columns)."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

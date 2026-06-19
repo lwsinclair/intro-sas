@@ -1,0 +1,45 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA example
+
+NOTE: Processing inline DATALINES (20 lines)
+
+NOTE: Read 20 rows from DATALINES.
+NOTE: Wrote example (20 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT yesno defined (2 ranges).
+NOTE: DATA example
+
+
+NOTE: Read 20 rows from example.
+NOTE: Wrote example (20 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC CONTENTS data=example
+
+NOTE: PROC CONTENTS completed: 20 observations, 5 variables
+NOTE: PROC SORT data=example
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 20 rows from example.
+NOTE: Wrote example (20 rows, 5 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC PRINT data=example
+
+NOTE: PROC PRINT completed: 20 observations printed, 5 variables
+NOTE: PROC FREQ
+WARNING: 50% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+NOTE: ODS plot written: freq_mosaic_sex_disability.spec.json
+NOTE: PROC FREQ statement used.
+NOTE: PROC TTEST data=example
+
+NOTE: ODS plot written: ttest_summary.spec.json
+NOTE: PROC TTEST ODS Graphics generated.
+NOTE: PROC TTEST statement used.

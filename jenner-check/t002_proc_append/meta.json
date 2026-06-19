@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_proc_append",
+  "source_file": "Code/08. Working with Multiple SAS Data Sets/01 Appending.sas",
+  "source_blob_sha": "2bb098223531765ba62d220e94fc7793b7e54ba4",
+  "source_commit": "3931e79e37ca8fcd17ad640193f73a4c9b70eee3",
+  "tier": "real_data",
+  "notes": "PROC APPEND demonstration: appends with identical variables, append where BASE has the superset of variables, and FORCE append when DATA= carries an extra variable (correctly dropped with a WARNING). Self-contained DATALINES. Trimmed the one intermediate no-FORCE error-demo step so the bundle runs end to end; all APPEND logic retained verbatim."
+}

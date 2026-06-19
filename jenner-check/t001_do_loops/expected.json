@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-06-19T05:19:12.202121Z",
+  "_captured_run_id": "r_019ede51216b716088d23521a409a30a",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote simple1 (1 rows, 2 columns).",
+    "NOTE: Wrote nested (10 rows, 2 columns).",
+    "NOTE: Wrote simple8 (11 rows, 1 columns).",
+    "NOTE: Wrote simple9 (10 rows, 1 columns)."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-06-19T05:21:10.423378Z",
+  "_captured_run_id": "r_019ede5357807b12ad3b82a19ea9e5de",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote ds (20 rows, 3 columns).",
+    "NOTE: Wrote ds_2 (20 rows, 4 columns)."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

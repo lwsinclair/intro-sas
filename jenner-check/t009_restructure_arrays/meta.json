@@ -1,0 +1,8 @@
+{
+  "bundle": "t009_restructure_arrays",
+  "source_file": "Code/08. Working with Multiple SAS Data Sets/Rescructuring SAS Data Sets Using Arrays.sas",
+  "source_blob_sha": "6a8ed435358016516c5e07c9dd1874ce73b1ac5c",
+  "source_commit": "3931e79e37ca8fcd17ad640193f73a4c9b70eee3",
+  "tier": "real_data",
+  "notes": "Reshaping data with arrays: wide-to-long via explicit OUTPUT vs a one-dimensional ARRAY, an implicitly-dimensioned ARRAY, a two-dimensional ARRAY, and long-to-wide using RETAIN with FIRST./LAST. by-group processing. Self-contained DATALINES. Trimmed a trailing external-LIBNAME (ostar.) section; all array/restructuring steps on the instream data kept verbatim."
+}

@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-06-19T05:20:24.398059Z",
+  "_captured_run_id": "r_019ede529f427c01a0222c7da12ce0eb",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote advisees (5 rows, 3 columns).",
+    "NOTE: Wrote advisees_masters (5 rows, 3 columns)."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

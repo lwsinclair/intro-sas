@@ -1,0 +1,30 @@
+                                                   The FREQ Procedure
+
+Table of soda by animal
+
+soda  |       Cat |       Dog |      Total
+------+-----------+-----------+-----------
+Coke  |        22 |        78 |        100
+      |     11.00 |     39.00 |      50.00
+      |     22.00 |     78.00 |     100.00
+      |     25.58 |     68.42 |      50.00
+------+-----------+-----------+-----------
+Pepsi |        64 |        36 |        100
+      |     32.00 |     18.00 |      50.00
+      |     64.00 |     36.00 |     100.00
+      |     74.42 |     31.58 |      50.00
+------+-----------+-----------+-----------
+Total |        86 |       114 |        200
+
+Statistics for Table of soda by animal
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                1 35.9853       0.0000
+Likelihood Ratio Chi-Square               1 37.2607       0.0000
+Fisher's Exact Test                                      0.0000
+
+Phi Coefficient                      0.4242
+Contingency Coefficient              0.3905
+Cramer's V                           0.4242
+

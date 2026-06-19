@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-06-19T05:20:11.924524Z",
+  "_captured_run_id": "r_019ede526c8a7ca2a3f65d819cd26b01",
+  "status": "ok",
+  "exit_code": 1,
+  "log_contains": [
+    "NOTE: Appended 3 rows.",
+    "NOTE: Appended 2 rows.",
+    "WARNING: Variable program was not found on BASE= file. The variable will not be added to the BASE= file.",
+    "NOTE: PROC PRINT completed: 10 observations printed, 3 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

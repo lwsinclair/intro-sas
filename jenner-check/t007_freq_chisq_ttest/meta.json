@@ -1,0 +1,8 @@
+{
+  "bundle": "t007_freq_chisq_ttest",
+  "source_file": "Code/01. Getting Started/01 Demonstrate Programming Process.sas",
+  "source_blob_sha": "71de0b67383cde38f82e4eb6dbcc001dc277beb9",
+  "source_commit": "3931e79e37ca8fcd17ad640193f73a4c9b70eee3",
+  "tier": "real_data",
+  "notes": "Tour of core procedures on one instream data set: PROC FORMAT with a value format, PROC CONTENTS, PROC SORT + PROC PRINT with BY-group reporting and TITLE/ID, PROC FREQ two-way table with CHISQ, and PROC TTEST comparing height by sex (CLASS/VAR/LABEL). Self-contained DATALINES. Converted the leading star-comment header to a block comment and trimmed a trailing legacy PROC GCHART vbar3d step; all other steps verbatim."
+}

@@ -1,0 +1,8 @@
+{
+  "bundle": "t011_transpose_bygroup",
+  "source_file": "Code/09. By Group Processing/01. Introduction to By-Group Processing.sas",
+  "source_blob_sha": "1e8de614d9a757469b4984b4bc8c3b57b5417058",
+  "source_commit": "3931e79e37ca8fcd17ad640193f73a4c9b70eee3",
+  "tier": "real_data",
+  "notes": "By-group processing on long-format longitudinal data: PROC TRANSPOSE to reshape long-to-wide (BY/ID/PREFIX), then FIRST./LAST. logic to number observations within each id and a WHERE on the last-observation flag to find the mean count per participant. Self-contained DATALINES. Trimmed a leading external .sas7bdat SET section and a fragile transpose-output array section; the instream by-group and transpose steps kept verbatim."
+}

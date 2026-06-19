@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_do_loops",
+  "source_file": "Code/07. Iterative Processing and Arrays/01 DO Loops.sas",
+  "source_blob_sha": "ed59904e68b542b9e415b769006d5404ac1c38bc",
+  "source_commit": "3931e79e37ca8fcd17ad640193f73a4c9b70eee3",
+  "tier": "real_data",
+  "notes": "DATA-step DO loops: iterative DO with BY increments and lists, nested DO, DO WHILE and DO UNTIL with OUTPUT; results printed with PROC PRINT. Self-contained (instream DATALINES). Verbatim from source."
+}

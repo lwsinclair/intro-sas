@@ -1,0 +1,59 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA advisees
+
+NOTE: Processing inline DATALINES (3 lines)
+
+NOTE: Read 3 rows from DATALINES.
+NOTE: Wrote advisees (3 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA advisees_2012
+
+NOTE: Processing inline DATALINES (3 lines)
+
+NOTE: Read 3 rows from DATALINES.
+NOTE: Wrote advisees_2012 (3 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC APPEND base=advisees data=advisees_2012
+
+NOTE: Appended 3 rows.
+NOTE: PROC PRINT data=advisees
+
+NOTE: PROC PRINT completed: 6 observations printed, 3 variables
+NOTE: DATA advisees_2013
+
+NOTE: Processing inline DATALINES (2 lines)
+
+NOTE: Read 2 rows from DATALINES.
+NOTE: Wrote advisees_2013 (2 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC APPEND base=advisees data=advisees_2013
+
+NOTE: Appended 2 rows.
+NOTE: PROC PRINT data=advisees
+
+NOTE: PROC PRINT completed: 8 observations printed, 3 variables
+NOTE: DATA advisees_2014
+
+NOTE: Processing inline DATALINES (2 lines)
+
+NOTE: Read 2 rows from DATALINES.
+NOTE: Wrote advisees_2014 (2 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC APPEND base=advisees data=advisees_2014
+
+WARNING: Variable program was not found on BASE= file. The variable will not be added to the BASE= file.
+NOTE: Appended 2 rows.
+NOTE: PROC PRINT data=advisees
+
+NOTE: PROC PRINT completed: 10 observations printed, 3 variables

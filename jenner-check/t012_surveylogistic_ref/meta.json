@@ -1,0 +1,8 @@
+{
+  "bundle": "t012_surveylogistic_ref",
+  "source_file": "Code/Other Topics/Setting Reference Level.sas",
+  "source_blob_sha": "c0c477f3459eca937989679ac479cdff0db22ad4",
+  "source_commit": "3931e79e37ca8fcd17ad640193f73a4c9b70eee3",
+  "tier": "real_data",
+  "notes": "PROC SURVEYLOGISTIC with a CLASS statement setting an explicit reference level (ref= param=ref) on a character predictor, producing maximum-likelihood estimates and odds ratios. Self-contained DATALINES; verbatim from source. This tiny teaching data set exhibits quasi-complete separation (some estimates diverge), which is inherent to the data; the run is deterministic, so pinned fields are limited to status and structural NOTE lines."
+}
